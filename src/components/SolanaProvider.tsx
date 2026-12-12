@@ -8,9 +8,7 @@ import {
 import { WalletModalProvider } from "@solana/wallet-adapter-react-ui";
 import "@solana/wallet-adapter-react-ui/styles.css";
 
-const DEFAULT_RPC =
-  process.env.NEXT_PUBLIC_SOLANA_RPC_URL ||
-  "https://api.mainnet-beta.solana.com";
+const DEFAULT_RPC = "https://api.mainnet-beta.solana.com";
 
 /**
  * Solana Wallet Standard provider (automatically detects Phantom, Solflare,

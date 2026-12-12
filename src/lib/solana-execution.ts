@@ -4,7 +4,7 @@ import type { ParityBoardAsset } from "./rwa-engine";
 export const USDC_MINT = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
 export const USDC_DECIMALS = 6;
 export const SOLANA_RPC_URL =
-  process.env["NEXT_PUBLIC_SOLANA_RPC_URL"] ||
+  process.env["SOLANA_RPC_URL"] ||
   "https://api.mainnet-beta.solana.com";
 
 const TOKEN_PROGRAM_ID = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA";

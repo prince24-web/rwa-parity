@@ -80,7 +80,7 @@ cp .env.example .env.local
 
 ```env
 COINGECKO_PRO_API_KEY=your_coingecko_pro_api_key_here
-NEXT_PUBLIC_SOLANA_RPC_URL=https://api.mainnet-beta.solana.com
+SOLANA_RPC_URL=https://api.mainnet-beta.solana.com
 ```
 *(Never commit `.env.local` — it is ignored by `.gitignore`.)*
 
