@@ -3,7 +3,24 @@
 > **Long Tail: A Solana Hackathon** (*Trading & Financial Markets Track*)
 > Live Solana DEX vs. global reference price dislocations, 7-day spread Z-scores, cross-issuer parity, and router slippage breakeven math for tokenized stocks, ETFs, and commodities on Solana.
 
-*Data powered by [CoinGecko API](https://www.coingecko.com/en/api).*
+* **Live App:** [https://rwa-parity-delta.vercel.app](https://rwa-parity-delta.vercel.app)
+* **Data Attribution:** Powered by [CoinGecko API](https://www.coingecko.com/en/api)
+
+---
+
+## Screenshots
+
+### 1. Live Solana RWA Parity Board
+![RWA Parity Board](docs/screenshots/01-parity-board.png)
+
+### 2. Dislocation Inspector, Cross-Issuer Parity & 7-Day Spread Chart
+![Dislocation Inspector](docs/screenshots/02-dislocation-inspector.png)
+
+### 3. True Net Edge Calculator, Max Profitable Size & Zero-Cost Mainnet Dry-Run
+![True Net Edge and Mainnet Dry-Run](docs/screenshots/03-true-net-edge-dry-run.png)
+
+### 4. Paper Trading Desk ($10K Virtual USDC) & Spread Convergence Tracking
+![Paper Trading Desk](docs/screenshots/04-paper-desk.png)
 
 ---
 
